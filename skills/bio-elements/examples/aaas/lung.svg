@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="肺 (lung) - bio-elements skill">
+  <title>肺 (lung) - bio-elements skill</title>
+  <g id="bio-lung" stroke-linecap="round" stroke-linejoin="round">
+    <g id="lung-lobes">
+      <path d="M112 70 C78 74 54 110 52 158 C51 190 66 205 92 204 C106 203 112 192 112 170 Z" fill="#F67373" stroke="#EE0000" stroke-width="5.0"/>
+      <path d="M128 70 C162 74 186 110 188 158 C189 190 174 205 148 204 C134 203 128 192 128 170 Z" fill="#F67373" stroke="#EE0000" stroke-width="5.0"/>
+    </g>
+    <g id="lung-airway" fill="none" stroke="#631879">
+      <path d="M111 20 L111 56 M129 20 L129 56" stroke-width="3.0"/>
+      <path d="M120 56 L120 76" stroke-width="7"/>
+      <path d="M120 76 L100 100 M120 76 L140 100" stroke-width="6"/>
+      <path d="M100 100 L92 124 M100 100 L108 120 M140 100 L148 124 M140 100 L132 120 M92 124 L86 142" stroke-width="3.0"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,206 @@
+{
+  "skill": "bio-elements",
+  "palette": "npg",
+  "palette_label": "Nature (NPG)",
+  "palette_colors": [
+    "#E64B35",
+    "#4DBBD5",
+    "#00A087",
+    "#3C5488",
+    "#F39B7F",
+    "#8491B4",
+    "#91D1C2",
+    "#DC0000",
+    "#7E6148",
+    "#B09C85"
+  ],
+  "canvas": 240,
+  "files": {
+    "cell.svg": {
+      "element": "cell",
+      "zh": "动物细胞",
+      "colors": [
+        "#00584A",
+        "#007361",
+        "#00A087",
+        "#4DBBD5",
+        "#AFE0EC",
+        "#CCECE7",
+        "#E64B35",
+        "#F4AEA4"
+      ]
+    },
+    "nucleus.svg": {
+      "element": "nucleus",
+      "zh": "细胞核",
+      "colors": [
+        "#273758",
+        "#2B3C62",
+        "#3C5488",
+        "#D8DDE7",
+        "#E64B35",
+        "#F4AEA4"
+      ]
+    },
+    "mitochondrion.svg": {
+      "element": "mitochondrion",
+      "zh": "线粒体",
+      "colors": [
+        "#963122",
+        "#A63626",
+        "#E64B35",
+        "#F2A59A"
+      ]
+    },
+    "dna.svg": {
+      "element": "dna",
+      "zh": "DNA 双螺旋",
+      "colors": [
+        "#00A087",
+        "#3C5488",
+        "#4DBBD5",
+        "#F39B7F"
+      ]
+    },
+    "protein.svg": {
+      "element": "protein",
+      "zh": "蛋白质",
+      "colors": [
+        "#378799",
+        "#3C5488",
+        "#4DBBD5",
+        "#A6DDEA",
+        "#E64B35",
+        "#EE8172"
+      ]
+    },
+    "antibody.svg": {
+      "element": "antibody",
+      "zh": "抗体",
+      "colors": [
+        "#273758",
+        "#3C5488",
+        "#4DBBD5",
+        "#E64B35",
+        "#F19C90"
+      ]
+    },
+    "virus.svg": {
+      "element": "virus",
+      "zh": "病毒",
+      "colors": [
+        "#00A087",
+        "#3C5488",
+        "#4DBBD5",
+        "#E64B35",
+        "#F4AEA4"
+      ]
+    },
+    "bacterium.svg": {
+      "element": "bacterium",
+      "zh": "细菌",
+      "colors": [
+        "#00584A",
+        "#006858",
+        "#00A087",
+        "#3C5488",
+        "#80D0C3"
+      ]
+    },
+    "red_blood_cell.svg": {
+      "element": "red_blood_cell",
+      "zh": "红细胞",
+      "colors": [
+        "#A63626",
+        "#E64B35",
+        "#F19C90",
+        "#F8C9C2"
+      ]
+    },
+    "platelet.svg": {
+      "element": "platelet",
+      "zh": "血小板",
+      "colors": [
+        "#865546",
+        "#AF705B",
+        "#F39B7F",
+        "#F7B9A5",
+        "#F8C8B9",
+        "#FAD7CC"
+      ]
+    },
+    "immune_cell.svg": {
+      "element": "immune_cell",
+      "zh": "免疫细胞",
+      "colors": [
+        "#3C5488",
+        "#4DBBD5",
+        "#94A1BE",
+        "#B8E4EE",
+        "#E64B35"
+      ]
+    },
+    "neuron.svg": {
+      "element": "neuron",
+      "zh": "神经元",
+      "colors": [
+        "#2B3C62",
+        "#3C5488",
+        "#94A1BE",
+        "#94D6E6",
+        "#E64B35",
+        "#EE8172"
+      ]
+    },
+    "brain.svg": {
+      "element": "brain",
+      "zh": "大脑",
+      "colors": [
+        "#963122",
+        "#A63626",
+        "#E64B35",
+        "#F4AEA4"
+      ]
+    },
+    "heart.svg": {
+      "element": "heart",
+      "zh": "心脏",
+      "colors": [
+        "#3C5488",
+        "#963122",
+        "#E64B35",
+        "#EE8172"
+      ]
+    },
+    "liver.svg": {
+      "element": "liver",
+      "zh": "肝脏",
+      "colors": [
+        "#007361",
+        "#4CBCAB",
+        "#963122",
+        "#E64B35",
+        "#EE8172"
+      ]
+    },
+    "lung.svg": {
+      "element": "lung",
+      "zh": "肺",
+      "colors": [
+        "#3C5488",
+        "#4DBBD5",
+        "#9DDAE8"
+      ]
+    },
+    "kidney.svg": {
+      "element": "kidney",
+      "zh": "肾脏",
+      "colors": [
+        "#3C5488",
+        "#963122",
+        "#E64B35",
+        "#EE8172"
+      ]
+    }
+  }
+}

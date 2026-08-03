@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="肝脏 (liver) - bio-elements skill">
+  <title>肝脏 (liver) - bio-elements skill</title>
+  <g id="bio-liver" stroke-linecap="round" stroke-linejoin="round">
+    <g id="liver-lobes">
+      <path d="M44 118 C44 86 84 62 138 64 C192 66 208 92 200 116 C214 124 214 146 198 158 C160 178 96 178 62 158 C46 148 44 132 44 118 Z" fill="#7680B3" stroke="#3B4992" stroke-width="5.0"/>
+      <path d="M120 66 L118 168" stroke="#262F5F" stroke-width="3.0" fill="none"/>
+    </g>
+    <g id="liver-gallbladder">
+      <path d="M150 158 C150 148 160 142 168 146 C176 150 178 160 172 168 C166 176 156 176 152 168 C150 164 150 162 150 158 Z" fill="#4CAE7D" stroke="#006432" stroke-width="3.0"/>
+    </g>
+  </g>
+</svg>

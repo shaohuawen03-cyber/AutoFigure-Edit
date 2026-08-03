@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="病毒 (virus) - bio-elements skill">
+  <title>病毒 (virus) - bio-elements skill</title>
+  <g id="bio-virus" stroke-linecap="round" stroke-linejoin="round">
+    <g id="virus-envelope">
+      <circle cx="120" cy="120" r="62" fill="#A7ADCE" stroke="#3B4992" stroke-width="5.0"/>
+    </g>
+    <g id="virus-spikes">
+      <line x1="180.0" y1="120.0" x2="204.0" y2="120.0" stroke="#631879" stroke-width="3.0"/>
+      <circle cx="204.0" cy="120.0" r="7.5" fill="#631879"/>
+      <line x1="172.0" y1="150.0" x2="192.7" y2="162.0" stroke="#631879" stroke-width="3.0"/>
+      <circle cx="192.7" cy="162.0" r="7.5" fill="#631879"/>
+      <line x1="150.0" y1="172.0" x2="162.0" y2="192.7" stroke="#631879" stroke-width="3.0"/>
+      <circle cx="162.0" cy="192.7" r="7.5" fill="#631879"/>
+      <line x1="120.0" y1="180.0" x2="120.0" y2="204.0" stroke="#631879" stroke-width="3.0"/>
+      <circle cx="120.0" cy="204.0" r="7.5" fill="#631879"/>
+      <line x1="90.0" y1="172.0" x2="78.0" y2="192.7" stroke="#631879" stroke-width="3.0"/>
+      <circle cx="78.0" cy="192.7" r="7.5" fill="#631879"/>
+      <line x1="68.0" y1="150.0" x2="47.3" y2="162.0" stroke="#631879" stroke-width="3.0"/>
+      <circle cx="47.3" cy="162.0" r="7.5" fill="#631879"/>
+      <line x1="60.0" y1="120.0" x2="36.0" y2="120.0" stroke="#631879" stroke-width="3.0"/>
+      <circle cx="36.0" cy="120.0" r="7.5" fill="#631879"/>
+      <line x1="68.0" y1="90.0" x2="47.3" y2="78.0" stroke="#631879" stroke-width="3.0"/>
+      <circle cx="47.3" cy="78.0" r="7.5" fill="#631879"/>
+      <line x1="90.0" y1="68.0" x2="78.0" y2="47.3" stroke="#631879" stroke-width="3.0"/>
+      <circle cx="78.0" cy="47.3" r="7.5" fill="#631879"/>
+      <line x1="120.0" y1="60.0" x2="120.0" y2="36.0" stroke="#631879" stroke-width="3.0"/>
+      <circle cx="120.0" cy="36.0" r="7.5" fill="#631879"/>
+      <line x1="150.0" y1="68.0" x2="162.0" y2="47.3" stroke="#631879" stroke-width="3.0"/>
+      <circle cx="162.0" cy="47.3" r="7.5" fill="#631879"/>
+      <line x1="172.0" y1="90.0" x2="192.7" y2="78.0" stroke="#631879" stroke-width="3.0"/>
+      <circle cx="192.7" cy="78.0" r="7.5" fill="#631879"/>
+    </g>
+    <g id="virus-genome" fill="none" stroke="#008B45" stroke-width="3.0">
+      <path d="M88 112 Q104 96 118 112 T148 112"/>
+      <path d="M92 136 Q106 124 120 136 T150 134"/>
+    </g>
+    <g id="virus-surface-proteins">
+      <circle cx="96" cy="88" r="6" fill="#EE0000"/>
+      <circle cx="150" cy="146" r="6" fill="#EE0000"/>
+    </g>
+  </g>
+</svg>

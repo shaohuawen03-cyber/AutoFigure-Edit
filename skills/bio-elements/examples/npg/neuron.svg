@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="神经元 (neuron) - bio-elements skill">
+  <title>神经元 (neuron) - bio-elements skill</title>
+  <g id="bio-neuron" stroke-linecap="round" stroke-linejoin="round">
+    <g id="neuron-axon" fill="none" stroke="#3C5488" stroke-width="4">
+      <path d="M100 118 L204 118"/>
+      <path d="M204 118 L214 100"/>
+      <path d="M204 118 L218 118"/>
+      <path d="M204 118 L214 136"/>
+    </g>
+    <g id="neuron-dendrites" fill="none" stroke="#3C5488" stroke-width="4">
+      <path d="M58 100 L34 82 M46 91 L38 66"/>
+      <path d="M52 120 L24 120 M38 120 L24 134"/>
+      <path d="M58 140 L34 160 M46 150 L40 172"/>
+    </g>
+    <g id="neuron-myelin">
+      <rect x="122" y="105" width="20" height="26" rx="12" fill="#EE8172" stroke="#E64B35" stroke-width="3.0"/>
+      <rect x="150" y="105" width="20" height="26" rx="12" fill="#EE8172" stroke="#E64B35" stroke-width="3.0"/>
+      <rect x="178" y="105" width="20" height="26" rx="12" fill="#EE8172" stroke="#E64B35" stroke-width="3.0"/>
+    </g>
+    <g id="neuron-soma">
+      <circle cx="76" cy="120" r="28" fill="#94A1BE" stroke="#3C5488" stroke-width="5.0"/>
+      <circle cx="76" cy="120" r="10" fill="#94D6E6" stroke="#2B3C62" stroke-width="3.0"/>
+    </g>
+    <g id="neuron-boutons" fill="#E64B35">
+      <circle cx="216" cy="98" r="6"/>
+      <circle cx="222" cy="118" r="6"/>
+      <circle cx="216" cy="138" r="6"/>
+    </g>
+  </g>
+</svg>

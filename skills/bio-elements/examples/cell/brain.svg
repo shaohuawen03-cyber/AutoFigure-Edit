@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="大脑 (brain) - bio-elements skill">
+  <title>大脑 (brain) - bio-elements skill</title>
+  <g id="bio-brain" stroke-linecap="round" stroke-linejoin="round">
+    <g id="brain-hemispheres">
+      <path d="M120 26 C64 26 34 66 34 116 C34 168 66 208 118 213 L122 213 C174 208 206 168 206 116 C206 66 176 26 120 26 Z" fill="#9CB7D8" stroke="#225EA8" stroke-width="5.0"/>
+      <line x1="120" y1="30" x2="120" y2="212" stroke="#184479" stroke-width="4"/>
+    </g>
+    <g id="brain-sulci" fill="none" stroke="#163D6D" stroke-width="3.0">
+      <path d="M104 48 Q70 60 58 92"/>
+      <path d="M108 88 Q76 96 66 132"/>
+      <path d="M106 132 Q80 142 74 172"/>
+      <path d="M108 176 Q88 186 84 200"/>
+      <path d="M136 48 Q170 60 182 92"/>
+      <path d="M132 88 Q164 96 174 132"/>
+      <path d="M134 132 Q160 142 166 172"/>
+      <path d="M132 176 Q152 186 156 200"/>
+    </g>
+  </g>
+</svg>

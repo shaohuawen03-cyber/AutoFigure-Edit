@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="动物细胞 (cell) - bio-elements skill">
+  <title>动物细胞 (cell) - bio-elements skill</title>
+  <g id="bio-cell" stroke-linecap="round" stroke-linejoin="round">
+    <g id="cell-membrane">
+      <ellipse cx="120" cy="120" rx="96" ry="84" fill="#CCECE7" stroke="#00A087" stroke-width="5.0"/>
+      <ellipse cx="120" cy="120" rx="86" ry="74" fill="none" stroke="#007361" stroke-width="2" stroke-dasharray="6 8"/>
+    </g>
+    <g id="cell-nucleus">
+      <circle cx="118" cy="120" r="34" fill="#F4AEA4" stroke="#E64B35" stroke-width="5.0"/>
+      <circle cx="118" cy="120" r="11" fill="#E64B35"/>
+    </g>
+    <g id="cell-vesicles">
+      <circle cx="176" cy="100" r="9" fill="#AFE0EC" stroke="#4DBBD5" stroke-width="3.0"/>
+      <circle cx="66" cy="132" r="7" fill="#AFE0EC" stroke="#4DBBD5" stroke-width="3.0"/>
+    </g>
+    <g id="cell-ribosomes">
+      <circle cx="72" cy="92" r="3.2" fill="#00584A"/>
+      <circle cx="88" cy="158" r="3.2" fill="#00584A"/>
+      <circle cx="150" cy="82" r="3.2" fill="#00584A"/>
+      <circle cx="168" cy="150" r="3.2" fill="#00584A"/>
+      <circle cx="98" cy="66" r="3.2" fill="#00584A"/>
+      <circle cx="158" cy="180" r="3.2" fill="#00584A"/>
+    </g>
+  </g>
+</svg>

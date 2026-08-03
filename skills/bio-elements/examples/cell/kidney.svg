@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="肾脏 (kidney) - bio-elements skill">
+  <title>肾脏 (kidney) - bio-elements skill</title>
+  <g id="bio-kidney" stroke-linecap="round" stroke-linejoin="round">
+    <g id="kidney-ureter" fill="none" stroke="#ED6347" stroke-width="8">
+      <path d="M156 146 C176 164 186 188 188 214"/>
+    </g>
+    <g id="kidney-body">
+      <path d="M148 42 C96 44 60 84 60 128 C60 172 96 206 148 208 C164 208 170 194 164 178 C158 162 148 152 148 128 C148 104 158 92 166 76 C174 58 166 41 148 42 Z" fill="#648EC2" stroke="#225EA8" stroke-width="5.0"/>
+    </g>
+    <g id="kidney-pelvis" fill="none" stroke="#163D6D" stroke-width="3.0">
+      <path d="M150 108 C138 112 132 120 132 130 C132 140 138 146 152 150"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="细胞核 (nucleus) - bio-elements skill">
+  <title>细胞核 (nucleus) - bio-elements skill</title>
+  <g id="bio-nucleus" stroke-linecap="round" stroke-linejoin="round">
+    <g id="nucleus-envelope">
+      <circle cx="120" cy="120" r="92" fill="#E0D1E4" stroke="#631879" stroke-width="5.0"/>
+      <circle cx="120" cy="120" r="78" fill="none" stroke="#471157" stroke-width="3.0" stroke-dasharray="4 9"/>
+    </g>
+    <g id="nucleus-chromatin" fill="none" stroke="#40104F" stroke-width="3.0">
+      <path d="M66 96 Q84 84 96 98 T124 96"/>
+      <path d="M148 84 Q168 88 170 106"/>
+      <path d="M64 150 Q82 140 94 152"/>
+      <path d="M146 158 Q164 150 176 160"/>
+    </g>
+    <g id="nucleus-nucleolus">
+      <circle cx="117" cy="124" r="26" fill="#A7ADCE" stroke="#3B4992" stroke-width="4"/>
+      <circle cx="117" cy="124" r="9" fill="#3B4992"/>
+    </g>
+  </g>
+</svg>

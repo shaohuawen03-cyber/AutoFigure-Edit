@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="血小板 (platelet) - bio-elements skill">
+  <title>血小板 (platelet) - bio-elements skill</title>
+  <g id="bio-platelet" stroke-linecap="round" stroke-linejoin="round">
+    <g id="platelet-cluster">
+      <circle cx="100" cy="112" r="26" fill="#F7B9A5" stroke="#AF705B" stroke-width="4"/>
+      <circle cx="142" cy="98" r="20" fill="#F8C8B9" stroke="#AF705B" stroke-width="4"/>
+      <circle cx="132" cy="140" r="17" fill="#FAD7CC" stroke="#F39B7F" stroke-width="4"/>
+    </g>
+    <g id="platelet-granules" fill="#865546">
+      <circle cx="98" cy="110" r="3"/>
+      <circle cx="108" cy="120" r="2.5"/>
+      <circle cx="142" cy="96" r="2.8"/>
+      <circle cx="134" cy="140" r="2.4"/>
+    </g>
+  </g>
+</svg>

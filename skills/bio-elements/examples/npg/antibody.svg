@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="抗体 (antibody) - bio-elements skill">
+  <title>抗体 (antibody) - bio-elements skill</title>
+  <g id="bio-antibody" stroke-linecap="round" stroke-linejoin="round">
+    <g id="antibody-heavy-chain" fill="none" stroke="#3C5488" stroke-width="13">
+      <path d="M120 148 L120 216"/>
+      <path d="M120 148 L74 86"/>
+      <path d="M120 148 L166 86"/>
+    </g>
+    <g id="antibody-light-chain" fill="none" stroke="#4DBBD5" stroke-width="7">
+      <path d="M98 116 L74 86"/>
+      <path d="M142 116 L166 86"/>
+    </g>
+    <g id="antibody-hinge" stroke="#273758" stroke-width="3.0">
+      <line x1="112" y1="158" x2="128" y2="158"/>
+      <line x1="112" y1="168" x2="128" y2="168"/>
+    </g>
+    <g id="antibody-binding-sites">
+      <circle cx="72" cy="80" r="14" fill="#F19C90" stroke="#E64B35" stroke-width="4"/>
+      <circle cx="168" cy="80" r="14" fill="#F19C90" stroke="#E64B35" stroke-width="4"/>
+    </g>
+  </g>
+</svg>

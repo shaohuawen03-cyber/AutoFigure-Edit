@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="心脏 (heart) - bio-elements skill">
+  <title>心脏 (heart) - bio-elements skill</title>
+  <g id="bio-heart" stroke-linecap="round" stroke-linejoin="round">
+    <g id="heart-aorta" fill="none" stroke="#ED6347" stroke-width="11">
+      <path d="M104 66 C100 42 122 26 146 26 C164 26 180 34 188 46"/>
+      <path d="M122 36 L118 20" stroke-width="7"/>
+      <path d="M142 28 L142 14" stroke-width="7"/>
+      <path d="M162 30 L168 18" stroke-width="7"/>
+    </g>
+    <g id="heart-body">
+      <path d="M118 66 C92 38 44 52 46 100 C47 142 84 170 118 212 C152 170 190 142 190 98 C190 52 144 38 118 66 Z" fill="#648EC2" stroke="#225EA8" stroke-width="5.0"/>
+    </g>
+    <g id="heart-coronary" fill="none" stroke="#163D6D" stroke-width="3.0">
+      <path d="M80 104 C100 124 132 132 154 112"/>
+    </g>
+  </g>
+</svg>
